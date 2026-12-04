@@ -237,8 +237,7 @@ if (!function_exists('chromenews_custom_style')) {
             body:is(.aft-dark-mode,.aft-light-mode).single span.tags-links a:hover,
             .chromenews-pagination .nav-links .page-numbers.current,
             .aft-light-mode p.awpa-more-posts a:hover,
-            p.awpa-more-posts a:hover,
-            .wp-post-author-meta .wp-post-author-meta-more-posts a.awpa-more-posts:hover{
+            p.awpa-more-posts a:hover{
             border-color: <?php chromenews_esc_custom_style($secondary_color) ?>;
             }
             .entry-content h1 a, .entry-content h2 a,
@@ -261,7 +260,6 @@ if (!function_exists('chromenews_custom_style')) {
             body:is(.aft-dark-mode,.aft-light-mode) .entry-content p.wp-block-tag-cloud a.tag-cloud-link:hover,
             body:is(.aft-dark-mode,.aft-light-mode) .entry-content :is(.wp-block-tag-cloud,.tagcloud) a:hover,
             :is(.wp-block-tag-cloud,.tagcloud) a:hover,
-            .aft-dark-mode .wp-post-author-meta .wp-post-author-meta-more-posts a:hover,
             body footer.site-footer .wp-post-author-meta .wp-post-author-meta-more-posts a:hover{
             border-color: <?php chromenews_esc_custom_style($secondary_color) ?>;
             }
