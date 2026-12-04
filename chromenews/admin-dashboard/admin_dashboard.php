@@ -116,6 +116,19 @@ if (!class_exists('AF_themes_info')) {
       );
 
 
+      
+      // Our getting started page.
+      add_submenu_page(
+        'chromenews', // Parent slug.
+        __('Starter Sites', 'chromenews'), // Page title.
+        __('Starter Sites', 'chromenews'), // Menu title.
+        'manage_options', // Capability.
+        'starter-sites', // Menu slug.
+        array($this, 'chromenews_render_starter_sites'), // Callback function.
+        // $starter_sites_order
+      );
+
+
       // Our getting started page.
       add_submenu_page(
         'chromenews', // Parent slug.
@@ -127,16 +140,21 @@ if (!class_exists('AF_themes_info')) {
 
       );
 
-
-      // Our getting started page.
       add_submenu_page(
         'chromenews', // Parent slug.
-        __('Starter Sites', 'chromenews'), // Page title.
-        __('Starter Sites', 'chromenews'), // Menu title.
+        __('Header Builder', 'chromenews'), // Page title.
+        __('Header Builder', 'chromenews'), // Menu title.
         'manage_options', // Capability.
-        'starter-sites', // Menu slug.
-        array($this, 'chromenews_render_starter_sites'), // Callback function.
-        // $starter_sites_order
+        'customize.php?autofocus[section]=header_builder'
+
+
+      );
+      add_submenu_page(
+        'chromenews', // Parent slug.
+        __('Footer Builder', 'chromenews'), // Page title.
+        __('Footer Builder', 'chromenews'), // Menu title.
+        'manage_options', // Capability.
+        'customize.php?autofocus[section]=footer_builder'
       );
 
       add_submenu_page(
