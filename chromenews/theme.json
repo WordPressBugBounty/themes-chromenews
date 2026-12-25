@@ -1,5 +1,6 @@
+
 {
-    "$schema": "https://schemas.wp.org/trunk/theme.json",
+    "$schema": "https://schemas.wp.org/wp/7.2/theme.json",
     "version": 3,
     "settings": {
         "appearanceTools": true,
@@ -12,6 +13,8 @@
             "blockGap": true,
             "margin": true,
             "padding": true,
+            "customSpacingSize": true,
+            "defaultSpacingSizes": true,
             "units": [
                 "%",
                 "px",
@@ -19,7 +22,51 @@
                 "rem",
                 "vh",
                 "vw",
-                "dvh"
+                "dvh",
+                "svh",
+                "lvh"
+            ],
+            "spacingSizes": [
+                {
+                    "name": "2X Small",
+                    "slug": "20",
+                    "size": "0.25rem"
+                },
+                {
+                    "name": "Extra Small",
+                    "slug": "30",
+                    "size": "0.5rem"
+                },
+                {
+                    "name": "Small",
+                    "slug": "40",
+                    "size": "0.75rem"
+                },
+                {
+                    "name": "Medium",
+                    "slug": "50",
+                    "size": "1rem"
+                },
+                {
+                    "name": "Large",
+                    "slug": "60",
+                    "size": "1.5rem"
+                },
+                {
+                    "name": "Extra Large",
+                    "slug": "70",
+                    "size": "2rem"
+                },
+                {
+                    "name": "2X Large",
+                    "slug": "80",
+                    "size": "3rem"
+                },
+                {
+                    "name": "3X Large",
+                    "slug": "90",
+                    "size": "4rem"
+                }
             ]
         },
         "typography": {
@@ -28,6 +75,8 @@
             "fontStyle": true,
             "fontWeight": true,
             "fontSize": true,
+            "customFontSize": true,
+            "defaultFontSizes": true,
             "letterSpacing": true,
             "lineHeight": true,
             "textAlign": true,
@@ -36,7 +85,74 @@
             "textIndent": true,
             "dropCap": true,
             "textColumns": true,
-            "textShadow": true
+            "textShadow": true,
+            "defaultTextShadowPresets": true
+        },
+        "color": {
+            "background": true,
+            "text": true,
+            "link": true,
+            "heading": true,
+            "button": true,
+            "caption": true,
+            "custom": true,
+            "customDuotone": true,
+            "customGradient": true,
+            "defaultPalette": true,
+            "defaultGradients": true,
+            "defaultDuotone": true
+        },
+        "background": {
+            "backgroundImage": true,
+            "backgroundSize": true,
+            "gradient": true
+        },
+        "dimensions": {
+            "minHeight": true,
+            "aspectRatio": true,
+            "defaultAspectRatios": true,
+            "aspectRatios": [
+                {
+                    "name": "Square",
+                    "slug": "square",
+                    "ratio": "1"
+                },
+                {
+                    "name": "Landscape 4:3",
+                    "slug": "landscape-4-3",
+                    "ratio": "4/3"
+                },
+                {
+                    "name": "Landscape 3:2",
+                    "slug": "landscape-3-2",
+                    "ratio": "3/2"
+                },
+                {
+                    "name": "Widescreen 16:9",
+                    "slug": "widescreen",
+                    "ratio": "16/9"
+                },
+                {
+                    "name": "Portrait 3:4",
+                    "slug": "portrait-3-4",
+                    "ratio": "3/4"
+                },
+                {
+                    "name": "Portrait 2:3",
+                    "slug": "portrait-2-3",
+                    "ratio": "2/3"
+                }
+            ]
+        },
+        "position": {
+            "sticky": true
+        },
+        "lightbox": {
+            "enabled": true,
+            "allowEditing": true
+        },
+        "blockVisibility": {
+            "allowEditing": true
         },
         "border": {
             "color": true,
@@ -45,18 +161,38 @@
             "width": true
         },
         "shadow": {
-            "defaultPresets": true
+            "defaultPresets": true,
+            "presets": [
+                {
+                    "name": "Subtle",
+                    "slug": "subtle",
+                    "shadow": "0 2px 8px rgba(0, 0, 0, 0.08)"
+                },
+                {
+                    "name": "Medium",
+                    "slug": "medium",
+                    "shadow": "0 4px 16px rgba(0, 0, 0, 0.12)"
+                },
+                {
+                    "name": "Strong",
+                    "slug": "strong",
+                    "shadow": "0 8px 30px rgba(0, 0, 0, 0.16)"
+                }
+            ]
         },
         "custom": {
             "lineHeight": {
                 "flat": "1",
                 "tight": "1.2",
-                "normal": "1.5"
+                "normal": "1.5",
+                "relaxed": "1.7",
+                "loose": "1.9"
+            },
+            "transition": {
+                "fast": "150ms",
+                "normal": "250ms",
+                "slow": "400ms"
             }
-        },
-        "background": {
-            "backgroundImage": true,
-            "backgroundSize": true
         }
     },
     "styles": {
