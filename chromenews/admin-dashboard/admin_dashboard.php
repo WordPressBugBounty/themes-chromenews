@@ -75,7 +75,7 @@ if (!class_exists('AF_themes_info')) {
       if (is_admin() && isset($_GET['page'])) {
 
         $page = sanitize_text_field($_GET['page']);
-        if ($page === 'aft-block-patterns' || $page === 'aft-template-kits' || $page === $this->theme_slug || $page === 'explore-more') {
+        if ($page === 'aft-block-patterns' || $page === 'af-translate' || $page === 'aft-template-kits' || $page === $this->theme_slug || $page === 'explore-more') {
 
           $classes = array_merge($classes, [
             'aft-theme-admin-menu-dashboard'
@@ -116,7 +116,6 @@ if (!class_exists('AF_themes_info')) {
       );
 
 
-      
       // Our getting started page.
       add_submenu_page(
         'chromenews', // Parent slug.
@@ -156,6 +155,8 @@ if (!class_exists('AF_themes_info')) {
         'manage_options', // Capability.
         'customize.php?autofocus[section]=footer_builder'
       );
+
+
 
       add_submenu_page(
         'chromenews', // Parent slug.
@@ -448,6 +449,7 @@ if (!class_exists('AF_themes_info')) {
           'block_patterns' => get_template_directory_uri() . '/admin-dashboard/assets/images/block-patterns.jpg',
           'template_kits' => get_template_directory_uri() . '/admin-dashboard/assets/images/template-kits.jpg',
           'af_companion' => get_template_directory_uri() . '/admin-dashboard/assets/images/af-companion.png',
+          'af_translate' => get_template_directory_uri() . '/admin-dashboard/assets/images/af-translate.png',
           'can_manage_options' => current_user_can('manage_options'),
 
         ]
@@ -535,6 +537,7 @@ if (!class_exists('AF_themes_info')) {
       require_once  get_template_directory() . '/admin-dashboard/rest-api/class-admin-notice.php';
       require_once  get_template_directory() . '/admin-dashboard/rest-api/class-ajaxcall.php';
       require_once get_template_directory() . '/admin-dashboard/class-af-companion.php';
+      require_once get_template_directory() . '/admin-dashboard/class-af-translate.php';
     }
 
     public function chromenews_get_plugins_list_data()

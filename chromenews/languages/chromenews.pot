@@ -2,14 +2,14 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: ChromeNews 6.5.5\n"
+"Project-Id-Version: ChromeNews 6.6.4\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/chromenews\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-20T07:10:22+00:00\n"
+"POT-Creation-Date: 2026-12-30T16:59:12+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: chromenews\n"
@@ -55,88 +55,100 @@ msgstr ""
 
 #: admin-dashboard/admin_dashboard.php:122
 #: admin-dashboard/admin_dashboard.php:123
-msgid "Customize"
+msgid "Starter Sites"
 msgstr ""
 
 #: admin-dashboard/admin_dashboard.php:134
 #: admin-dashboard/admin_dashboard.php:135
-msgid "Starter Sites"
+msgid "Customize"
 msgstr ""
 
 #: admin-dashboard/admin_dashboard.php:144
 #: admin-dashboard/admin_dashboard.php:145
+#: inc/customizer/builder/class-header-footer-builder.php:36
+msgid "Header Builder"
+msgstr ""
+
+#: admin-dashboard/admin_dashboard.php:153
+#: admin-dashboard/admin_dashboard.php:154
+#: inc/customizer/builder/class-header-footer-builder.php:45
+msgid "Footer Builder"
+msgstr ""
+
+#: admin-dashboard/admin_dashboard.php:163
+#: admin-dashboard/admin_dashboard.php:164
 msgid "Elementor Kits"
 msgstr ""
 
-#: admin-dashboard/admin_dashboard.php:154
-#: admin-dashboard/admin_dashboard.php:155
+#: admin-dashboard/admin_dashboard.php:173
+#: admin-dashboard/admin_dashboard.php:174
 msgid "Block Patterns"
 msgstr ""
 
-#: admin-dashboard/admin_dashboard.php:167
+#: admin-dashboard/admin_dashboard.php:186
 #: admin-dashboard/src/components/json/dashboard-content.js:26
 #: admin-dashboard/src/components/json/freepro-content.js:209
 msgid "Upgrade to Pro"
 msgstr ""
 
-#: admin-dashboard/admin_dashboard.php:168
+#: admin-dashboard/admin_dashboard.php:187
 #: inc/customizer/customizer.php:195
 msgid "Upgrade Now"
 msgstr ""
 
-#: admin-dashboard/admin_dashboard.php:217
+#: admin-dashboard/admin_dashboard.php:236
 msgid "The Templatespare plugin should be updated to the latest version"
 msgstr ""
 
-#: admin-dashboard/admin_dashboard.php:220
+#: admin-dashboard/admin_dashboard.php:239
 msgid "Import a Starter Site, Personalize, and Live it in 3 Easy Steps!"
 msgstr ""
 
-#: admin-dashboard/admin_dashboard.php:289
+#: admin-dashboard/admin_dashboard.php:308
 #, php-format
 msgid "Blockspare plugin version should be more than %s."
 msgstr ""
 
-#: admin-dashboard/admin_dashboard.php:294
+#: admin-dashboard/admin_dashboard.php:313
 msgid "One-click Demo Import, Block Editor Ready, No Code Required! Built with Blockspare."
 msgstr ""
 
-#: admin-dashboard/admin_dashboard.php:365
+#: admin-dashboard/admin_dashboard.php:384
 #, php-format
 msgid "Elespare plugin version should be more than %s."
 msgstr ""
 
-#: admin-dashboard/admin_dashboard.php:366
+#: admin-dashboard/admin_dashboard.php:385
 msgid "One-click Import, Header/Footer Builder, Multilingual Support! Powered by Elespare."
 msgstr ""
 
-#: admin-dashboard/admin_dashboard.php:443
+#: admin-dashboard/admin_dashboard.php:463
 msgid "Are you sure you want to install this plugin?"
 msgstr ""
 
-#: admin-dashboard/admin_dashboard.php:444
+#: admin-dashboard/admin_dashboard.php:464
 #: admin-dashboard/rest-api/api-request.php:29
 msgid "Install Now"
 msgstr ""
 
-#: admin-dashboard/admin_dashboard.php:445
+#: admin-dashboard/admin_dashboard.php:465
 #: admin-dashboard/rest-api/api-request.php:74
 #: lib/tgm/class-tgm-plugin-activation.php:2726
 msgid "Activate"
 msgstr ""
 
-#: admin-dashboard/admin_dashboard.php:446
+#: admin-dashboard/admin_dashboard.php:466
 #: admin-dashboard/rest-api/api-request.php:70
 msgid "Activated"
 msgstr ""
 
-#: admin-dashboard/admin_dashboard.php:564
+#: admin-dashboard/admin_dashboard.php:585
 #: admin-dashboard/rest-api/api-request.php:104
 #: admin-dashboard/rest-api/class-admin-notice.php:144
 msgid "Get Starter Sites"
 msgstr ""
 
-#: admin-dashboard/admin_dashboard.php:569
+#: admin-dashboard/admin_dashboard.php:590
 #: admin-dashboard/rest-api/class-admin-notice.php:148
 #: admin-dashboard/src/components/blockspare.demo.js:13
 #: admin-dashboard/src/components/companion-demo.js:12
@@ -145,7 +157,7 @@ msgstr ""
 msgid "Get Started"
 msgstr ""
 
-#: admin-dashboard/admin_dashboard.php:570
+#: admin-dashboard/admin_dashboard.php:591
 #: admin-dashboard/rest-api/class-admin-notice.php:149
 msgid "The \"Get Started\" action will install/activate the Templatespare and Blockspare plugins for Starter Sites and Templates."
 msgstr ""
@@ -171,6 +183,27 @@ msgstr ""
 
 #: admin-dashboard/class-af-companion.php:112
 msgid "Performance Optimization, and Publisher Growth Tools!"
+msgstr ""
+
+#: admin-dashboard/class-af-translate.php:39
+msgid "New"
+msgstr ""
+
+#: admin-dashboard/class-af-translate.php:42
+msgid "AI Translate"
+msgstr ""
+
+#: admin-dashboard/class-af-translate.php:44
+#, php-format
+msgid "AI Translate %s"
+msgstr ""
+
+#: admin-dashboard/class-af-translate.php:94
+msgid "The AF Translate plugin should be updated to the latest version"
+msgstr ""
+
+#: admin-dashboard/class-af-translate.php:98
+msgid "Bulk AI translation, PO editor and POT generator and Language progress tracking!"
 msgstr ""
 
 #: admin-dashboard/rest-api/api-request.php:99
@@ -324,14 +357,6 @@ msgstr ""
 
 #: inc/customizer/builder/class-header-footer-builder-control.php:59
 msgid "Close choose element modal"
-msgstr ""
-
-#: inc/customizer/builder/class-header-footer-builder.php:36
-msgid "Header Builder"
-msgstr ""
-
-#: inc/customizer/builder/class-header-footer-builder.php:45
-msgid "Footer Builder"
 msgstr ""
 
 #: inc/customizer/builder/class-header-footer-builder.php:82
@@ -2506,6 +2531,18 @@ msgstr ""
 msgid "Front-page Widgets Template"
 msgstr ""
 
+#: admin-dashboard/src/components/aftranslate-demo.js:12
+msgid "Start Translating with AI"
+msgstr ""
+
+#: admin-dashboard/src/components/aftranslate-demo.js:28
+msgid "Translate Your Website in Minutes with AI"
+msgstr ""
+
+#: admin-dashboard/src/components/aftranslate-demo.js:34
+msgid "Translate themes, plugins, and JavaScript with OpenAI, Claude, DeepL, or Gemini. Manage PO files, generate POT files, and track translation progress — all in one place using AF Translate plugin."
+msgstr ""
+
 #: admin-dashboard/src/components/blockspare.demo.js:18
 msgid "Update Blockspare Pro"
 msgstr ""
@@ -2922,4 +2959,89 @@ msgstr ""
 
 #: admin-dashboard/src/components/templatespare-demo.js:28
 msgid "Easy Website Building with Zero Code"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "2X Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Extra Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Extra Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "2X Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "3X Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Aspect ratio name"
+msgid "Square"
+msgstr ""
+
+#: theme.json
+msgctxt "Aspect ratio name"
+msgid "Landscape 4:3"
+msgstr ""
+
+#: theme.json
+msgctxt "Aspect ratio name"
+msgid "Landscape 3:2"
+msgstr ""
+
+#: theme.json
+msgctxt "Aspect ratio name"
+msgid "Widescreen 16:9"
+msgstr ""
+
+#: theme.json
+msgctxt "Aspect ratio name"
+msgid "Portrait 3:4"
+msgstr ""
+
+#: theme.json
+msgctxt "Aspect ratio name"
+msgid "Portrait 2:3"
+msgstr ""
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Subtle"
+msgstr ""
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Strong"
 msgstr ""
